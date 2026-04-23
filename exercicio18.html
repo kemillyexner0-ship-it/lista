@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="exercicio18.css">
+<script>
+function abrirModal() {
+    document.getElementById("modal").style.display = "block";
+}
+function fecharModal() {
+    document.getElementById("modal").style.display = "none";
+}
+</script>
+</head>
+<body>
+ 
+<button onclick="abrirModal()">Abrir Modal</button>
+ 
+<div id="modal" class="modal">
+    <div class="conteudo">
+        <p>Este é um modal simples.</p>
+        <button onclick="fecharModal()">Fechar</button>
+    </div>
+</div>
+ 
+</body>
+</html>

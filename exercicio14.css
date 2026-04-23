@@ -1,0 +1,13 @@
+.container {
+    display: flex;
+}
+ 
+.coluna {
+    width: 33%;
+    height: 200px;
+}
+ 
+.col1 { background: red; }
+.col2 { background: green; }
+.col3 { background: blue; }
+ 
